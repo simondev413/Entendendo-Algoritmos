@@ -1,0 +1,1 @@
+1.1 Voçê tem um nome e deseja encontrar o número de telefone para para este contacto na agenda telefônica.
